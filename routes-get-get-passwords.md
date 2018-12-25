@@ -5,6 +5,7 @@ Get all the passwords, personal and shared, that the user have authorization to 
 Method: "/get/passwords"
 
 Usage example:
+
 	$curl -vvv -H 'Authorization: Bearer XXXXXXXX' [GSENHA_API]/get/passwords
 
 Response in case of success:
