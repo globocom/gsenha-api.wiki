@@ -5,6 +5,7 @@ Useful when adding a password to a group you are not member of.
 Method: "/get/groups"
 
 Usage example:
+
 	$curl -v -H 'Authorization: Bearer XXXXXXXX' [GSENHA_API]/get/groups
 
 Response in case of success:
